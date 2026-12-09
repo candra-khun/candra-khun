@@ -17,9 +17,9 @@ Open to collaborations, freelance projects, and tech challenges.
 | Area | Tools |
 |---|---|
 | Frontend | HTML, CSS, React |
-| Backend | PHP, Laravel, CodeIgniter |
-| Database | MySQL |
-| Mobile | Java, Android Studio |
+| Backend | PHP, Laravel, CodeIgniter, Nest.Js, Next.Js |
+| Database | MySQL, PostgreeSQL |
+| Mobile | Java, flutter |
 | Tools | Git, GitHub |
 
 ## Projects
